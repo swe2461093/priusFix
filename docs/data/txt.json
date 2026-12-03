@@ -1,0 +1,15 @@
+{
+  "overview": {
+    "mn": "PriusFix нь зөвхөн Toyota Prius машинд зориулсан сэлбэг, тоноглол, гоёл чимэглэл, обуд-дугуй болон засвар үйлчилгээний онлайн дэлгүүр юм. Prius 20 (2003–2009), Prius 30 (2009–2015), Prius α (40), Prius 50 (2015–2022), Prius 60 (2023 –) үеийн машинд тохирох бараа бүрийг үнэ, баталгаа, үлдэгдэлтэй нь харуулна.\n\nБаруун талын машины зураг дээрх хэсгүүд (хөдөлгүүр, гибрид батарей, урд хэсэг, салон, дээвэр, арын хэсэг, дугуй) дээр дарж тухайн хэсгийн сэлбэгийг үнэтэй нь харна. Сонгосон бараагаа сагсанд хийж QPay, SocialPay, карт эсвэл дансаар төлөх боломжтой (туршилтын горим).\n\nМанай засварын төв гибрид батарей шалгах, сэргээх, инвертор, тоормос, түдгэлзүүр, дугуй угсрах үйлчилгээг цаг захиалгаар үзүүлнэ.",
+    "en": "PriusFix is an online store of parts, accessories, styling, rims & tires and repair services made only for the Toyota Prius. Every item that fits the Prius 20 (2003–2009), Prius 30 (2009–2015), Prius α (40), Prius 50 (2015–2022) and Prius 60 (2023 –) is listed with its price, warranty and stock.\n\nClick a part of the car on the right (engine, hybrid battery, front, interior, roof, rear, wheels) to see the parts for that area with prices. Put the items you choose in the cart and pay with QPay, SocialPay, card or bank transfer (test mode).\n\nOur repair center checks and reconditions hybrid batteries and services inverters, brakes, suspension and tires by appointment."
+  },
+  "zones": {
+    "front": { "mn": "Урд хэсэг (бампер, гэрэл)", "en": "Front (bumper, lights)", "icon": "fa-lightbulb" },
+    "engine": { "mn": "Хөдөлгүүр", "en": "Engine", "icon": "fa-oil-can" },
+    "roof": { "mn": "Дээвэр, шил", "en": "Roof & glass", "icon": "fa-car-rear" },
+    "interior": { "mn": "Салон", "en": "Interior", "icon": "fa-couch" },
+    "hybrid": { "mn": "Гибрид батарей", "en": "Hybrid battery", "icon": "fa-car-battery" },
+    "rear": { "mn": "Арын хэсэг", "en": "Rear", "icon": "fa-arrow-right-to-bracket" },
+    "wheels": { "mn": "Дугуй, тоормос, түдгэлзүүр", "en": "Wheels, brakes, suspension", "icon": "fa-circle-dot" }
+  }
+}

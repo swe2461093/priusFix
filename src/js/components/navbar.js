@@ -1,4 +1,5 @@
 import { t, toggleLanguage } from "../i18n/i18n.js";
+import { cartCount } from "../services/cartService.js";
 
 // Цэсийн холбоосууд: hash, дүрс, орчуулгын түлхүүр
 const NAV_LINKS = [
@@ -33,6 +34,7 @@ export function renderNavbar() {
               <a class="navbar-item app-nav-link" href="${link.href}">
                 <span class="icon"><i class="fas ${link.icon}"></i></span>
                 <span>${t(link.key)}</span>
+                ${link.href === "#/cart" ? `<span class="tag is-rounded is-danger app-cart-badge" id="cartBadge">${cartCount()}</span>` : ""}
               </a>`,
             ).join("")}
             <div class="navbar-item">
@@ -52,6 +54,12 @@ export function renderNavbar() {
 }
 
 window.addEventListener("hashchange", highlightActiveLink);
+
+// Сагс өөрчлөгдөхөд цэсний тоог шинэчилнэ.
+window.addEventListener("cart-change", (e) => {
+  const badge = document.getElementById("cartBadge");
+  if (badge) badge.textContent = e.detail;
+});
 
 // Гар утсан дээр burger товч дарахад цэс нээгдэнэ/хаагдана.
 function bindNavbarEvents(root) {

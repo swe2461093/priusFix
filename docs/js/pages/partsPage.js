@@ -7,8 +7,9 @@ import { bindSidebar, bindMenuListToggle } from "../fn/sidebarEvents.js";
 import { renderSearchName } from "../components/searchNameSidebar.js";
 import { renderSearchSettings } from "../components/searchSettingsSidebar.js";
 import { renderCategoryList } from "../components/categoryListSidebar.js";
-import { t } from "../i18n/i18n.js";
+import { t, tr } from "../i18n/i18n.js";
 import { loadImages } from "../services/imageService.js";
+import { getTxt } from "../services/dataService.js";
 import { bindImageButtons } from "../components/imageModal.js";
 
 export async function renderPartsPage(query = {}) {
@@ -16,7 +17,7 @@ export async function renderPartsPage(query = {}) {
   app.innerHTML = renderPageLayout({ content: renderNotification(t("parts.loading")) });
 
   try {
-    const [products] = await Promise.all([getProducts(), loadImages()]); // өгөгдөл + зургийн жагсаалт
+    const [products, , txt] = await Promise.all([getProducts(), loadImages(), getTxt()]); // өгөгдөл + зураг + хэсгийн нэр
     initProductData(products);
     resetSearchState(query); // #/parts?cat=Тоормос&model=Prius 30 гэх мэт
 
@@ -25,6 +26,7 @@ export async function renderPartsPage(query = {}) {
       sidebarContent: `${renderSearchName()} ${renderSearchSettings()} ${renderCategoryList(buildCategoryGroups(products))}`,
       mainContent: `
         <h2 class="title is-4 app-title"><i class="fas fa-gears has-text-primary"></i> ${t("parts.title")}</h2>
+        ${zoneTag(txt.zones[query.zone])}
         <div id="resultArea"></div>
       `,
     });
@@ -51,4 +53,13 @@ function syncControls() {
     l.classList.toggle("is-active", active);
     if (active && s.category) l.closest("ul.app-sublist")?.closest("li")?.classList.add("is-open");
   });
+}
+
+// Нүүр хуудасны машины зурагнаас ирсэн бол аль хэсгээр шүүснийг харуулна.
+function zoneTag(zone) {
+  if (!zone) return "";
+  return `<div class="tags has-addons mb-3">
+    <span class="tag is-medium is-primary"><i class="fas ${zone.icon} mr-2"></i>${tr(zone)}</span>
+    <a class="tag is-medium is-delete" href="#/parts" title="${t("info.clear")}"></a>
+  </div>`;
 }

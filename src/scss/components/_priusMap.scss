@@ -1,0 +1,116 @@
+// Нүүр хуудасны интерактив Prius зураг ба мэдээллийн modal
+.app-map-box {
+  border-radius: 16px;
+  background: linear-gradient(180deg, #f0fdf7, #ffffff);
+}
+
+.app-prius-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+
+  .app-car-body {
+    fill: #dbe4ee;
+    stroke: #0b1f3a;
+    stroke-width: 3;
+  }
+
+  .app-zone {
+    fill: rgba(14, 159, 110, 0.28);
+    stroke: #0b1f3a;
+    stroke-width: 1.5;
+    cursor: pointer;
+    transition: fill 0.2s ease;
+    outline: none;
+
+    &:hover,
+    &:focus {
+      fill: rgba(14, 159, 110, 0.7);
+    }
+
+    &[data-zone="hybrid"] {
+      fill: rgba(30, 58, 138, 0.3);
+    }
+
+    &[data-zone="hybrid"]:hover,
+    &[data-zone="hybrid"]:focus {
+      fill: rgba(30, 58, 138, 0.7);
+    }
+
+    &[data-zone="roof"],
+    &[data-zone="interior"] {
+      fill: rgba(56, 189, 248, 0.3);
+    }
+
+    &[data-zone="roof"]:hover,
+    &[data-zone="interior"]:hover,
+    &[data-zone="roof"]:focus,
+    &[data-zone="interior"]:focus {
+      fill: rgba(56, 189, 248, 0.75);
+    }
+
+    &[data-zone="wheels"] circle {
+      fill: #1f2937;
+    }
+
+    &[data-zone="wheels"]:hover circle,
+    &[data-zone="wheels"]:focus circle {
+      fill: #0e9f6e;
+    }
+  }
+
+  .app-car-rim circle {
+    fill: #cbd5e1;
+    stroke: #64748b;
+    stroke-width: 3;
+  }
+
+  .app-car-lines path {
+    fill: none;
+    stroke: #0b1f3a;
+    stroke-width: 2;
+    opacity: 0.5;
+  }
+}
+
+.app-stats {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+
+  div {
+    flex: 1;
+    background: #0b1f3a;
+    color: #e5edf7;
+    border-radius: 12px;
+    padding: 0.8rem;
+    text-align: center;
+  }
+
+  b {
+    display: block;
+    font-size: 1.6rem;
+    color: #34d399;
+  }
+
+  span {
+    font-size: 0.8rem;
+  }
+}
+
+.app-info-modal {
+  .modal-card {
+    width: min(760px, 94vw);
+  }
+
+  .app-info-thumb {
+    width: 64px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  .app-info-foot {
+    gap: 0.5rem;
+  }
+}

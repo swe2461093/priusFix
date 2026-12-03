@@ -7,6 +7,7 @@ const state = {
   text: "",
   category: "",
   model: "",
+  zone: "", // машины хэсэг (Нүүр хуудасны зурагнаас)
   sort: "default",
 };
 
@@ -34,7 +35,8 @@ export function filterProducts() {
       !text || p.name.mn.toLowerCase().includes(text) || p.name.en.toLowerCase().includes(text) || p.code.toLowerCase().includes(text);
     const matchCategory = !state.category || p.category.mn === state.category;
     const matchModel = !state.model || p.models.includes(state.model);
-    return matchText && matchCategory && matchModel;
+    const matchZone = !state.zone || p.zone === state.zone;
+    return matchText && matchCategory && matchModel && matchZone;
   });
 
   const sorters = {
@@ -97,6 +99,7 @@ export function resetSearchState(query = {}) {
   state.text = query.q || "";
   state.category = query.cat || "";
   state.model = query.model || "";
+  state.zone = query.zone || "";
   state.sort = "default";
 }
 

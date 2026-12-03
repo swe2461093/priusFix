@@ -1,0 +1,85 @@
+{
+  "hours": { "open": "09:00", "close": "19:00", "step": 60, "closedDays": [0] },
+  "services": [
+    {
+      "id": "SV-01",
+      "image": "HY-003",
+      "icon": "fa-car-battery",
+      "name": { "mn": "Гибрид батарей шалгах, солих", "en": "Hybrid battery check & replacement" },
+      "desc": { "mn": "Батарейн блок бүрийн хүчдэл, температурыг оношлогоогоор шалгаж, сул эсийг солино.", "en": "Each battery block is tested for voltage and temperature; weak cells are replaced." },
+      "price": 150000,
+      "duration": 180,
+      "tags": [{ "mn": "Гибрид", "en": "Hybrid" }, { "mn": "Оношлогоо", "en": "Diagnostics" }]
+    },
+    {
+      "id": "SV-02",
+      "image": "BR-006",
+      "icon": "fa-circle-stop",
+      "name": { "mn": "Тоормосны засвар", "en": "Brake service" },
+      "desc": { "mn": "Колодк, диск, шингэнийг шалгаж солино. ABS алдааг уншина.", "en": "Pads, discs and fluid are checked and replaced. ABS codes are read." },
+      "price": 60000,
+      "duration": 90,
+      "tags": [{ "mn": "Аюулгүй байдал", "en": "Safety" }]
+    },
+    {
+      "id": "SV-03",
+      "image": "EN-001",
+      "icon": "fa-oil-can",
+      "name": { "mn": "Тос, шүүр солих", "en": "Oil & filter change" },
+      "desc": { "mn": "0W-20 синтетик тос, тосны болон агаарын шүүр солино.", "en": "0W-20 synthetic oil with oil and air filter replacement." },
+      "price": 35000,
+      "duration": 45,
+      "tags": [{ "mn": "Үйлчилгээ", "en": "Maintenance" }]
+    },
+    {
+      "id": "SV-04",
+      "image": "WH-007",
+      "icon": "fa-circle-dot",
+      "name": { "mn": "Дугуй угсрах, тэнцвэржүүлэх", "en": "Tyre fitting & balancing" },
+      "desc": { "mn": "Өвөл / зуны дугуй солих, тэнцвэржүүлэх, даралт тохируулах.", "en": "Winter / summer tyre change, balancing and pressure check." },
+      "price": 40000,
+      "duration": 60,
+      "tags": [{ "mn": "Дугуй", "en": "Wheels" }]
+    },
+    {
+      "id": "SV-05",
+      "image": "HY-005",
+      "icon": "fa-microchip",
+      "name": { "mn": "Инвертор, хөргөлтийн систем", "en": "Inverter & cooling system" },
+      "desc": { "mn": "Инверторын насос, антифриз, вентиляторын ажиллагааг шалгана.", "en": "Inverter pump, coolant and fan operation are checked." },
+      "price": 80000,
+      "duration": 120,
+      "tags": [{ "mn": "Гибрид", "en": "Hybrid" }]
+    },
+    {
+      "id": "SV-06",
+      "image": "SU-001",
+      "icon": "fa-car-burst",
+      "name": { "mn": "Явах эд анги, амортизатор", "en": "Suspension & shocks" },
+      "desc": { "mn": "Амортизатор, сайлентблок, шаровойг шалгаж солино.", "en": "Shocks, bushings and ball joints are inspected and replaced." },
+      "price": 70000,
+      "duration": 120,
+      "tags": [{ "mn": "Явах эд анги", "en": "Suspension" }]
+    },
+    {
+      "id": "SV-07",
+      "image": "LI-001",
+      "icon": "fa-lightbulb",
+      "name": { "mn": "Гэрэл, цахилгааны засвар", "en": "Lights & electrical" },
+      "desc": { "mn": "Гэрэл тохируулах, чийдэн солих, 12V батарей шалгах.", "en": "Headlight alignment, bulb replacement and 12V battery test." },
+      "price": 30000,
+      "duration": 45,
+      "tags": [{ "mn": "Цахилгаан", "en": "Electrical" }]
+    },
+    {
+      "id": "SV-08",
+      "image": "AC-001",
+      "icon": "fa-couch",
+      "name": { "mn": "Салоны оёол, чимэглэл", "en": "Interior upholstery & styling" },
+      "desc": { "mn": "Суудлын бүрээс, жолооны оёол, дэвсгэр, LED чимэглэл суурилуулах.", "en": "Seat covers, steering wheel stitching, mats and LED styling." },
+      "price": 120000,
+      "duration": 240,
+      "tags": [{ "mn": "Чимэглэл", "en": "Styling" }]
+    }
+  ]
+}

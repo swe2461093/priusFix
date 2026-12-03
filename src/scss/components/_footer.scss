@@ -1,0 +1,78 @@
+// Footer, холбоо барих
+.app-footer {
+  background: #0b1f3a;
+  color: #cbd5e1;
+  margin-top: 3rem;
+  padding: 3rem 1.5rem 2rem;
+
+  .app-brand-text {
+    color: #fff;
+
+    b {
+      color: #34d399;
+    }
+  }
+
+  .app-footer-title {
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+  }
+
+  a {
+    color: #a7f3d0;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+
+  li {
+    margin-bottom: 0.3rem;
+  }
+
+  .tag {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+  }
+
+  .app-footer-social a {
+    font-size: 1.6rem;
+    margin-right: 0.7rem;
+  }
+
+  hr {
+    background: rgba(255, 255, 255, 0.15);
+    height: 1px;
+  }
+}
+
+.app-contact-info {
+  border-top: 4px solid #0e9f6e;
+}
+
+.app-credits-scroll {
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.app-credits {
+  td {
+    vertical-align: middle;
+  }
+
+  code,
+  a,
+  .tag {
+    white-space: nowrap;
+  }
+}
+
+.app-credit-thumb {
+  min-width: 56px;
+  width: 56px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}

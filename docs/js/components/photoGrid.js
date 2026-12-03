@@ -21,6 +21,7 @@ export function renderPhotoGrid(items, lang = "mn") {
               <p class="has-text-weight-bold" style="color:#0e9f6e;font-size:1.15rem">
                 ${money(p.price)} ${p.old ? `<del class="has-text-grey is-size-7">${money(p.old)}</del>` : ""}
               </p>
+              ${p.code.startsWith("SV") ? "" : `<button class="button is-primary is-small is-fullwidth mt-2" data-add-cart="${p.code}"><span class="icon"><i class="fas fa-cart-plus"></i></span><span>${lang === "en" ? "Add to cart" : "Сагсанд нэмэх"}</span></button>`}
             </div>
           </div>
         </div>`,

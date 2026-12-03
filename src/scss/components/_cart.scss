@@ -1,0 +1,108 @@
+// Сагс, төлбөр, toast
+.app-cart-badge {
+  margin-left: 0.3rem;
+  font-size: 0.7rem;
+  height: 1.4em;
+}
+
+.app-cart-table {
+  td {
+    vertical-align: middle;
+  }
+
+  .app-cart-thumb {
+    width: 88px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .app-qty .input {
+    width: 3.2rem;
+  }
+}
+
+.app-summary {
+  position: sticky;
+  top: 5rem;
+  border-top: 4px solid #0e9f6e;
+}
+
+.app-pay-options {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.app-pay-option {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 0.75rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  cursor: pointer;
+  line-height: 1.2;
+
+  input {
+    accent-color: #0e9f6e;
+  }
+
+  .icon {
+    color: #0b1f3a;
+  }
+
+  &.is-selected {
+    border-color: #0e9f6e;
+    background: #ecfdf5;
+  }
+}
+
+.app-pay-modal {
+  .modal-card {
+    width: min(560px, 94vw);
+  }
+
+  .app-pay-foot {
+    gap: 0.5rem;
+  }
+
+  .app-qr {
+    position: relative;
+    display: inline-block;
+    padding: 8px;
+    border: 3px solid #0e9f6e;
+    border-radius: 12px;
+  }
+
+  .app-qr-label {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) rotate(-18deg);
+    background: rgba(239, 68, 68, 0.9);
+    color: #fff;
+    font-weight: 800;
+    padding: 2px 10px;
+    border-radius: 6px;
+    letter-spacing: 2px;
+  }
+}
+
+.app-toast-box {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 50;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.app-toast {
+  margin: 0 !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: opacity 0.4s ease;
+
+  &.is-hiding {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-label="Prius">
+  <!-- Газрын сүүдэр -->
+  <ellipse cx="395" cy="322" rx="360" ry="12" fill="#0b1f3a" opacity="0.12"/>
+  <!-- Их биеийн суурь хэлбэр (зүүн тийш харсан hatchback) -->
+  <path class="app-car-body" d="M40 238 L58 202 Q70 192 96 186 L300 160 Q380 95 450 86 Q560 82 700 150 L736 166 L746 232 L740 270 L665 270 A50 50 0 0 0 565 270 L225 270 A50 50 0 0 0 125 270 L46 270 Z"/>
+  <!-- Хэсгүүд: data-zone нь products.json-ийн zone талбартай таарна -->
+  <path class="app-zone" data-zone="front" d="M40 238 L58 202 Q70 192 96 186 L132 182 L128 270 L46 270 Z"><title>front</title></path>
+  <path class="app-zone" data-zone="engine" d="M132 182 L300 160 L304 226 L224 226 A52 52 0 0 0 128 228 Z"><title>engine</title></path>
+  <path class="app-zone" data-zone="roof" d="M300 160 Q380 95 450 86 Q560 82 700 150 L688 158 Q560 102 450 108 Q385 114 318 168 Z"><title>roof</title></path>
+  <path class="app-zone" data-zone="interior" d="M322 172 Q388 124 450 118 Q552 114 660 162 L652 204 L330 206 Z"><title>interior</title></path>
+  <path class="app-zone" data-zone="hybrid" d="M312 212 L560 212 L560 262 L312 262 Z"><title>hybrid</title></path>
+  <path class="app-zone" data-zone="rear" d="M664 164 L700 150 L736 166 L746 232 L740 270 L666 270 A52 52 0 0 0 660 226 Z"><title>rear</title></path>
+  <g class="app-zone" data-zone="wheels">
+    <title>wheels</title>
+    <circle cx="175" cy="278" r="44"/>
+    <circle cx="615" cy="278" r="44"/>
+  </g>
+  <!-- Обудны чимэглэл (дарагдахгүй) -->
+  <g class="app-car-rim" pointer-events="none">
+    <circle cx="175" cy="278" r="20"/>
+    <circle cx="615" cy="278" r="20"/>
+  </g>
+  <!-- Хаалганы зураас, гэрэл -->
+  <g class="app-car-lines" pointer-events="none">
+    <path d="M450 118 L446 206 M330 206 L652 204"/>
+    <path d="M60 206 L100 196"/>
+    <path d="M712 172 L738 182"/>
+  </g>
+</svg>

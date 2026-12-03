@@ -1,0 +1,29 @@
+{
+  "delivery": [
+    { "id": "pickup", "mn": "Дэлгүүрээс очиж авах", "en": "Pick up at the store", "price": 0 },
+    { "id": "city", "mn": "Улаанбаатар хотод хүргэх (24 цаг)", "en": "Delivery in Ulaanbaatar (24 h)", "price": 10000 },
+    { "id": "province", "mn": "Орон нутагт илгээх (2-4 хоног)", "en": "Send to a province (2-4 days)", "price": 25000 }
+  ],
+  "installFees": {
+    "Хөдөлгүүр": 25000,
+    "Гибрид систем": 120000,
+    "Тоормос": 30000,
+    "Түдгэлзүүр": 45000,
+    "Гэрэл, цахилгаан": 20000,
+    "Их бие": 60000,
+    "Салон": 15000,
+    "Электроник": 35000,
+    "Гадна чимэглэл": 20000,
+    "Обуд": 20000,
+    "Дугуй": 20000,
+    "Дугуйн дагалдах хэрэгсэл": 10000
+  },
+  "payments": [
+    { "id": "qpay", "mn": "QPay", "en": "QPay", "icon": "fa-qrcode", "note": { "mn": "Банкны апп-аар QR код уншуулж төлнө", "en": "Scan the QR code with a bank app" } },
+    { "id": "socialpay", "mn": "SocialPay", "en": "SocialPay", "icon": "fa-mobile-screen", "note": { "mn": "Утасны дугаар руу нэхэмжлэх илгээнэ", "en": "An invoice is sent to your phone number" } },
+    { "id": "card", "mn": "Карт (Visa / Mastercard / UnionPay)", "en": "Card (Visa / Mastercard / UnionPay)", "icon": "fa-credit-card", "note": { "mn": "Банкны аюулгүй хуудас руу шилжинэ", "en": "You are redirected to the bank's secure page" } },
+    { "id": "transfer", "mn": "Дансаар шилжүүлэх", "en": "Bank transfer", "icon": "fa-building-columns", "note": { "mn": "Захиалгын дугаараа гүйлгээний утгад бичнэ", "en": "Write the order number as the reference" } }
+  ],
+  "banks": ["Хаан банк", "Голомт банк", "Худалдаа хөгжлийн банк", "Төрийн банк", "Хас банк", "Капитрон банк", "Богд банк", "М банк"],
+  "transferAccount": { "bank": "Хаан банк", "number": "5000 0000 00", "name": "PriusFix ХХК" }
+}

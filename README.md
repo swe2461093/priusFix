@@ -35,10 +35,12 @@ src/
   js/config.js                # өгөгдлийн зам, Prius-ийн загварууд (20, 30, α 40, 50, 60)
   js/router.js, routes.js     # hash → хуудас, query параметр (#/parts?cat=Тоормос)
   js/i18n/                    # i18n.js (t, tr, toggleLanguage), translations.js (mn, en)
-  js/components/              # navbar, photoGrid, productCards, sidebar-ууд
-  js/layouts/                 # page, sidebarPage, notification
+  data/txt.json, checkout.json, services.json   # 6-р ажлын өгөгдөл
+  img/prius.svg               # интерактив машины зураг
+  js/components/              # navbar, footer, productCards, sidebar-ууд, priusMap, infoModal, paymentModal, bookingModal, serviceCard, toast
+  js/layouts/                 # page, sidebarPage, splitPage, gridPage, notification
   js/pages/                   # home, parts, cart, services, contact, notFound
-  js/services/                # productService, imageService
+  js/services/                # productService, imageService, dataService, cartService, bookingService
   js/fn/                      # хайлт, sidebar, формат
   js/data/showcase.js         # нүүр, үйлчилгээ, сагсны жишээ бараа
   scss/                       # main + components + layouts
@@ -62,5 +64,11 @@ tools/                        # serve.mjs (статик сервер), copyDocs.
 - **2.7 Хайлт, шүүлт** — `sidebarPageLayout.js` + 3 sidebar компонент: нэр/кодоор хайх, Prius-ийн загвар, эрэмбэлэх (үнэ ↑↓, нэр), карт дээр харуулах мэдээлэл; Сэлбэг / Тоноглол, чимэглэл / Обуд, дугуй гэсэн нээгддэг ангиллын цэс (тоотой). Номын хүснэгтийн оронд дэлгүүрт тохирох карт (хямдралын %, хуучин үнэ, үлдэгдэл). `#/parts?cat=Тоормос&model=Prius 30` гэж URL-ээр шүүнэ. Гар утсанд sidebar off-canvas.
 - **2.8 Зураг** — 103 бодит зураг (`img/products/<код>_<дугаар>.jpg`). `src/tools/generate-images-json.mjs` (`npm run build:images`) хавтсыг уншиж `images.json` үүсгэнэ. Карт дээр эхний зураг + "Зураг (n)" товч → `imageModal.js` (← → товч ба сум, эргэлддэг, ESC, бүтэн дэлгэц, зохиогч/лиценз/эх сурвалж).
 - **2.9 Хэл солих** — `tools/convertProductsMnEn.mjs` (`npm run convert:mnen`) нь `tools/dictionaryMnEn.json` толиор текст бүрийг `{ mn, en }` болгож `productsMnEn.json` үүсгэнэ, орчуулгагүй утгыг хэвлэнэ. Карт, ангиллын цэс `tr()`-ээр одоогийн хэлээр; хайлт хоёр хэлний нэрээр ажиллана; ангиллын түлхүүр монгол тул URL хоёр хэлэнд ижил.
+
+### 6-р ажил (2.10–2.13)
+- **2.10 Интерактив зураг** — аймгийн газрын зургийн оронд `img/prius.svg` (7 хэсэг: урд, хөдөлгүүр, дээвэр, салон, гибрид, хойд, дугуй). `priusMap.js` хэсэг бүрийг дарж (гар, хулгана) сонгоно → `infoModal.js` тухайн хэсгийн сэлбэгийг зураг, үнэтэй нь харуулна → `#/parts?zone=engine`. `data/txt.json` танилцуулга, хэсгийн нэр; `dataService.js` JSON/SVG-г cache-лна; `splitPageLayout.js` нүүр хуудсыг хуваана.
+- **2.11 Тооцоо, төлбөр** — `cartService.js` (localStorage + `cart-change` event → navbar-ийн тоо), `cartCalc.js` (хямдрал, ангиллын суурилуулалтын хөлс, хүргэлт, НӨАТ), `cartPage.js`, `paymentModal.js`: QPay (QR), SocialPay (утасны дугаар шалгах), карт (банкны хуудас руу, картын дугаар асуухгүй), дансаар. **Туршилтын горим — бодит төлбөр хийгдэхгүй.** `data/checkout.json` хүргэлт, хөлс, банкнууд.
+- **2.12 Grid, форм** — `data/services.json` (8 үйлчилгээ, ажлын цаг), `gridPageLayout.js`, `serviceCard.js`, шошгоор шүүх; `bookingModal.js` цаг захиалгын форм (утас, улсын дугаар, ням гараг, захиалагдсан цаг шалгана), `bookingService.js`, "Миний захиалсан цагууд" (цуцлах).
+- **2.13 Footer, холбоо барих** — `footer.js` бүх хуудсанд (хэл, сагс өөрчлөгдөхөд дахин зурна); `contactPage.js` хаяг/утас (жишээ), зурвасын форм, 103 зургийн эх сурвалжийн хайлттай хүснэгт.
 
 Үнэ нь жишээ (₮) бөгөөд бодит дэлгүүрийн үнэ биш. Зураг: Wikimedia Commons (CC BY / CC BY-SA / Public Domain), эх сурвалж `src/data/imageCredits.json`-д.

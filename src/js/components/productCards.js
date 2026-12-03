@@ -54,6 +54,9 @@ function renderCard(p, info) {
             ${formatPrice(p.price)}
             ${p.old_price ? `<del class="has-text-grey is-size-7">${formatPrice(p.old_price)}</del>` : ""}
           </p>
+          <button class="button is-primary is-small is-fullwidth mt-2" data-add-cart="${p.code}">
+            <span class="icon"><i class="fas fa-cart-plus"></i></span><span>${t("cart.add")}</span>
+          </button>
         </div>
       </div>
     </div>
