@@ -1,0 +1,105 @@
+// Sidebar бүхий хуудасны загвар
+.app-shell {
+  display: flex;
+  min-height: calc(100vh - 52px);
+}
+
+.app-sidebar {
+  width: 290px;
+  flex-shrink: 0;
+  padding: 1.25rem 1rem;
+  background: #f4f7fb;
+  border-right: 1px solid #e3e9f2;
+  position: sticky;
+  top: 52px;
+  height: calc(100vh - 52px);
+  overflow-y: auto;
+
+  .menu-label {
+    color: #0b1f3a;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+}
+
+.app-main-content {
+  flex: 1;
+  padding: 1.5rem 2rem;
+  min-width: 0;
+}
+
+.app-sidebar-mobile-head,
+.app-mobile-sidebar,
+.app-sidebar-overlay {
+  display: none;
+}
+
+@media screen and (max-width: 1023px) {
+  .app-sidebar {
+    position: fixed;
+    left: -320px;
+    top: 0;
+    height: 100vh;
+    z-index: 40;
+    transition: left 0.25s ease;
+
+    &.is-open {
+      left: 0;
+    }
+  }
+  .app-sidebar-mobile-head {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .app-mobile-sidebar {
+    display: inline-flex;
+  }
+  .app-sidebar-overlay.is-active {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 35;
+  }
+  .app-main-content {
+    padding: 1rem;
+  }
+}
+
+// Ангиллын жагсаалт
+.app-category-list {
+  a {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 8px;
+  }
+
+  .app-cat-link.is-active {
+    background: #0e9f6e;
+    color: #fff;
+
+    .tag {
+      background: rgba(255, 255, 255, 0.25);
+      color: #fff;
+    }
+  }
+
+  .app-toggle-sublist {
+    justify-content: space-between;
+    font-weight: 700;
+    color: #1e3a8a;
+  }
+
+  .app-sublist {
+    display: none;
+  }
+
+  li.is-open > .app-sublist {
+    display: block;
+  }
+
+  li.is-open > .app-toggle-sublist .app-arrow {
+    transform: rotate(180deg);
+  }
+}

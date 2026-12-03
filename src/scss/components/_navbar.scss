@@ -1,0 +1,70 @@
+// Navbar - дээр наалдсан, сүүдэртэй цэс
+.app-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+.app-navbar {
+  background: #0b1f3a;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+
+  .navbar-item,
+  .navbar-burger {
+    color: #e5edf7;
+  }
+
+  .app-nav-link {
+    font-weight: 600;
+    border-radius: 8px;
+    margin: 0.4rem 0.15rem;
+    transition: background 0.2s ease, color 0.2s ease;
+
+    &:hover,
+    &.is-active {
+      background: rgba(14, 159, 110, 0.18);
+      color: #34d399;
+    }
+  }
+
+  @media screen and (max-width: 1023px) {
+    .navbar-menu {
+      background: #0b1f3a;
+    }
+  }
+}
+
+.app-brand {
+  gap: 0.6rem;
+
+  .app-logo {
+    position: relative;
+    font-size: 1.6rem;
+    color: #34d399;
+  }
+
+  .app-logo-leaf {
+    position: absolute;
+    right: -10px;
+    top: -6px;
+    font-size: 0.8rem;
+    color: #a3e635;
+  }
+
+  .app-brand-text {
+    font-size: 1.35rem;
+    letter-spacing: 0.5px;
+    color: #fff;
+
+    b {
+      color: #34d399;
+    }
+  }
+}
+.app-lang-btn {
+  background: #34d399;
+  color: #0b1f3a;
+  border: none;
+  font-weight: 700;
+}
+

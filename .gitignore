@@ -1,0 +1,4 @@
+node_modules/
+stages/
+*.log
+.DS_Store

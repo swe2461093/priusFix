@@ -1,0 +1,38 @@
+@use "sass:color";
+
+// PriusFix өнгө: гибрид ногоон, хар хөх
+$primaryColor: #0e9f6e;
+$primaryColorDark: color.scale($primaryColor, $lightness: -15%);
+$accentColor: #1e3a8a;
+
+@import "../../node_modules/bulma/bulma";
+
+:root {
+  --bulma-primary-h: 160deg;
+  --bulma-primary-s: 84%;
+  --bulma-primary-l: 34%;
+  --bulma-link-h: 224deg;
+  --bulma-link-s: 64%;
+  --bulma-link-l: 33%;
+}
+
+body {
+  font-family: "Segoe UI", "Nunito", system-ui, sans-serif;
+}
+
+.button.is-primary {
+  background-color: $primaryColor;
+  color: white;
+}
+
+.button.is-primary:hover {
+  background-color: $primaryColorDark;
+}
+
+@import "./components/navbar";
+
+.app-title {
+  color: #0b1f3a;
+}
+@import "./layouts/sidebarPageLayout";
+@import "./components/productCard";

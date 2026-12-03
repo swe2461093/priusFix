@@ -1,0 +1,1081 @@
+[
+  {
+    "code": "EN-001",
+    "section": "Сэлбэг",
+    "category": "Хөдөлгүүр",
+    "name": "Тосны шүүр",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 18000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "Баталгаагүй",
+    "stock": 12,
+    "zone": "engine",
+    "description": "Тосны шүүр. Prius 20, Prius 30, Prius α (40), Prius 50, Prius 60 загварт тохирно. Оригинал (OEM) бараа."
+  },
+  {
+    "code": "EN-002",
+    "section": "Сэлбэг",
+    "category": "Хөдөлгүүр",
+    "name": "Агаар шүүр",
+    "models": [
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 35000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "Баталгаагүй",
+    "stock": 4,
+    "zone": "engine",
+    "description": "Агаар шүүр. Prius 30, Prius α (40), Prius 50 загварт тохирно. Оригинал (OEM) бараа."
+  },
+  {
+    "code": "EN-003",
+    "section": "Сэлбэг",
+    "category": "Хөдөлгүүр",
+    "name": "Салоны шүүр (нүүрстэй)",
+    "models": [
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 28000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 0,
+    "zone": "interior",
+    "description": "Салоны шүүр (нүүрстэй). Prius 30, Prius α (40), Prius 50, Prius 60 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "EN-004",
+    "section": "Сэлбэг",
+    "category": "Хөдөлгүүр",
+    "name": "Иридиум свеча (4ш)",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 120000,
+    "old_price": 140000,
+    "brand": "Оригинал (OEM)",
+    "warranty": "1 жил",
+    "stock": 25,
+    "zone": "engine",
+    "description": "Иридиум свеча (4ш). Prius 20, Prius 30, Prius α (40), Prius 50 загварт тохирно. Оригинал (OEM) бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "EN-005",
+    "section": "Сэлбэг",
+    "category": "Хөдөлгүүр",
+    "name": "Хөдөлгүүрийн тос 0W-20, 4л",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 98000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "Баталгаагүй",
+    "stock": 7,
+    "zone": "engine",
+    "description": "Хөдөлгүүрийн тос 0W-20, 4л. Prius 20, Prius 30, Prius α (40), Prius 50, Prius 60 загварт тохирно. Оригинал (OEM) бараа."
+  },
+  {
+    "code": "EN-006",
+    "section": "Сэлбэг",
+    "category": "Хөдөлгүүр",
+    "name": "Инверторын хөргөлтийн шингэн, 4л",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 65000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "Баталгаагүй",
+    "stock": 2,
+    "zone": "engine",
+    "description": "Инверторын хөргөлтийн шингэн, 4л. Prius 20, Prius 30, Prius α (40), Prius 50, Prius 60 загварт тохирно. Оригинал (OEM) бараа."
+  },
+  {
+    "code": "EN-007",
+    "section": "Сэлбэг",
+    "category": "Хөдөлгүүр",
+    "name": "Цахилгаан усны помп",
+    "models": [
+      "Prius 30",
+      "Prius α (40)"
+    ],
+    "price": 380000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "1 жил",
+    "stock": 15,
+    "zone": "engine",
+    "description": "Цахилгаан усны помп. Prius 30, Prius α (40) загварт тохирно. Оригинал (OEM) бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "EN-008",
+    "section": "Сэлбэг",
+    "category": "Хөдөлгүүр",
+    "name": "EGR хавхлага",
+    "models": [
+      "Prius 30",
+      "Prius α (40)"
+    ],
+    "price": 450000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "6 сар",
+    "stock": 9,
+    "zone": "engine",
+    "description": "EGR хавхлага. Prius 30, Prius α (40) загварт тохирно. Аналог бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "EN-009",
+    "section": "Сэлбэг",
+    "category": "Хөдөлгүүр",
+    "name": "Термостат",
+    "models": [
+      "Prius 20",
+      "Prius 30"
+    ],
+    "price": 85000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "6 сар",
+    "stock": 12,
+    "zone": "engine",
+    "description": "Термостат. Prius 20, Prius 30 загварт тохирно. Аналог бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "HY-001",
+    "section": "Сэлбэг",
+    "category": "Гибрид систем",
+    "name": "Гибрид батарей, шинэ",
+    "models": [
+      "Prius 30",
+      "Prius α (40)"
+    ],
+    "price": 3200000,
+    "old_price": 3500000,
+    "brand": "Оригинал (OEM)",
+    "warranty": "2 жил",
+    "stock": 0,
+    "zone": "hybrid",
+    "description": "Гибрид батарей, шинэ. Prius 30, Prius α (40) загварт тохирно. Оригинал (OEM) бараа, 2 жил баталгаатай."
+  },
+  {
+    "code": "HY-002",
+    "section": "Сэлбэг",
+    "category": "Гибрид систем",
+    "name": "Гибрид батарей, сэргээсэн",
+    "models": [
+      "Prius 20",
+      "Prius 30"
+    ],
+    "price": 1450000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 25,
+    "zone": "hybrid",
+    "description": "Гибрид батарей, сэргээсэн. Prius 20, Prius 30 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "HY-003",
+    "section": "Сэлбэг",
+    "category": "Гибрид систем",
+    "name": "Литий-ион гибрид батарей",
+    "models": [
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 4500000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "3 жил",
+    "stock": 7,
+    "zone": "hybrid",
+    "description": "Литий-ион гибрид батарей. Prius 50, Prius 60 загварт тохирно. Оригинал (OEM) бараа, 3 жил баталгаатай."
+  },
+  {
+    "code": "HY-005",
+    "section": "Сэлбэг",
+    "category": "Гибрид систем",
+    "name": "Инверторын насос",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)"
+    ],
+    "price": 290000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "1 жил",
+    "stock": 15,
+    "zone": "engine",
+    "description": "Инверторын насос. Prius 20, Prius 30, Prius α (40) загварт тохирно. Оригинал (OEM) бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "HY-006",
+    "section": "Сэлбэг",
+    "category": "Гибрид систем",
+    "name": "12V туслах аккумлятор",
+    "models": [
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 420000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "2 жил",
+    "stock": 9,
+    "zone": "hybrid",
+    "description": "12V туслах аккумлятор. Prius 30, Prius α (40), Prius 50 загварт тохирно. Оригинал (OEM) бараа, 2 жил баталгаатай."
+  },
+  {
+    "code": "HY-007",
+    "section": "Сэлбэг",
+    "category": "Гибрид систем",
+    "name": "Батарейн модуль (1ш)",
+    "models": [
+      "Prius 20",
+      "Prius 30"
+    ],
+    "price": 95000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "6 сар",
+    "stock": 12,
+    "zone": "hybrid",
+    "description": "Батарейн модуль (1ш). Prius 20, Prius 30 загварт тохирно. Аналог бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "BR-001",
+    "section": "Сэлбэг",
+    "category": "Тоормос",
+    "name": "Урд колодк",
+    "models": [
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 85000,
+    "old_price": 99000,
+    "brand": "Оригинал (OEM)",
+    "warranty": "6 сар",
+    "stock": 4,
+    "zone": "wheels",
+    "description": "Урд колодк. Prius 30, Prius α (40), Prius 50 загварт тохирно. Оригинал (OEM) бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "BR-002",
+    "section": "Сэлбэг",
+    "category": "Тоормос",
+    "name": "Хойд колодк",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 65000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "6 сар",
+    "stock": 0,
+    "zone": "wheels",
+    "description": "Хойд колодк. Prius 30, Prius 50 загварт тохирно. Аналог бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "BR-003",
+    "section": "Сэлбэг",
+    "category": "Тоормос",
+    "name": "Урд тоормосны диск (хос)",
+    "models": [
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 180000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "1 жил",
+    "stock": 25,
+    "zone": "wheels",
+    "description": "Урд тоормосны диск (хос). Prius 30, Prius α (40), Prius 50 загварт тохирно. Оригинал (OEM) бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "BR-004",
+    "section": "Сэлбэг",
+    "category": "Тоормос",
+    "name": "Тоормосны шингэн DOT3",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 25000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "Баталгаагүй",
+    "stock": 7,
+    "zone": "engine",
+    "description": "Тоормосны шингэн DOT3. Prius 20, Prius 30, Prius α (40), Prius 50, Prius 60 загварт тохирно. Оригинал (OEM) бараа."
+  },
+  {
+    "code": "BR-005",
+    "section": "Сэлбэг",
+    "category": "Тоормос",
+    "name": "ABS тоормосны актуатор",
+    "models": [
+      "Prius 30"
+    ],
+    "price": 1850000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "1 жил",
+    "stock": 2,
+    "zone": "engine",
+    "description": "ABS тоормосны актуатор. Prius 30 загварт тохирно. Оригинал (OEM) бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "BR-006",
+    "section": "Сэлбэг",
+    "category": "Тоормос",
+    "name": "Урд тоормосны суппорт",
+    "models": [
+      "Prius 30",
+      "Prius α (40)"
+    ],
+    "price": 260000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 15,
+    "zone": "wheels",
+    "description": "Урд тоормосны суппорт. Prius 30, Prius α (40) загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "SU-001",
+    "section": "Сэлбэг",
+    "category": "Түдгэлзүүр",
+    "name": "Урд амортизатор (хос)",
+    "models": [
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 380000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "1 жил",
+    "stock": 9,
+    "zone": "wheels",
+    "description": "Урд амортизатор (хос). Prius 30, Prius α (40), Prius 50 загварт тохирно. Оригинал (OEM) бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "SU-002",
+    "section": "Сэлбэг",
+    "category": "Түдгэлзүүр",
+    "name": "Хойд амортизатор (хос)",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 320000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 12,
+    "zone": "wheels",
+    "description": "Хойд амортизатор (хос). Prius 30, Prius 50 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "SU-003",
+    "section": "Сэлбэг",
+    "category": "Түдгэлзүүр",
+    "name": "Стабилизаторын тулгуур",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 45000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "6 сар",
+    "stock": 4,
+    "zone": "wheels",
+    "description": "Стабилизаторын тулгуур. Prius 20, Prius 30, Prius α (40), Prius 50 загварт тохирно. Аналог бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "SU-005",
+    "section": "Сэлбэг",
+    "category": "Түдгэлзүүр",
+    "name": "Дугуйн холхивч (ступица)",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 160000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "1 жил",
+    "stock": 25,
+    "zone": "wheels",
+    "description": "Дугуйн холхивч (ступица). Prius 30, Prius 50 загварт тохирно. Оригинал (OEM) бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "LI-001",
+    "section": "Сэлбэг",
+    "category": "Гэрэл, цахилгаан",
+    "name": "Урд LED гэрэл (баруун)",
+    "models": [
+      "Prius 30"
+    ],
+    "price": 750000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "1 жил",
+    "stock": 7,
+    "zone": "front",
+    "description": "Урд LED гэрэл (баруун). Prius 30 загварт тохирно. Оригинал (OEM) бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "LI-002",
+    "section": "Сэлбэг",
+    "category": "Гэрэл, цахилгаан",
+    "name": "Хойд гэрэл (зүүн)",
+    "models": [
+      "Prius 30"
+    ],
+    "price": 420000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "1 жил",
+    "stock": 2,
+    "zone": "rear",
+    "description": "Хойд гэрэл (зүүн). Prius 30 загварт тохирно. Оригинал (OEM) бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "LI-003",
+    "section": "Сэлбэг",
+    "category": "Гэрэл, цахилгаан",
+    "name": "Манангийн гэрэл (хос)",
+    "models": [
+      "Prius 30",
+      "Prius α (40)"
+    ],
+    "price": 180000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "6 сар",
+    "stock": 15,
+    "zone": "front",
+    "description": "Манангийн гэрэл (хос). Prius 30, Prius α (40) загварт тохирно. Аналог бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "LI-004",
+    "section": "Сэлбэг",
+    "category": "Гэрэл, цахилгаан",
+    "name": "LED чийдэн H11 (хос)",
+    "models": [
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 75000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "6 сар",
+    "stock": 9,
+    "zone": "front",
+    "description": "LED чийдэн H11 (хос). Prius 30, Prius α (40), Prius 50 загварт тохирно. Аналог бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "LI-005",
+    "section": "Сэлбэг",
+    "category": "Гэрэл, цахилгаан",
+    "name": "Шил арчигч (иж бүрдэл)",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 45000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 12,
+    "zone": "front",
+    "description": "Шил арчигч (иж бүрдэл). Prius 20, Prius 30, Prius α (40), Prius 50, Prius 60 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "BO-001",
+    "section": "Сэлбэг",
+    "category": "Их бие",
+    "name": "Урд бампер",
+    "models": [
+      "Prius 30"
+    ],
+    "price": 480000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 4,
+    "zone": "front",
+    "description": "Урд бампер. Prius 30 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "BO-002",
+    "section": "Сэлбэг",
+    "category": "Их бие",
+    "name": "Цахилгаан хажуугийн толь",
+    "models": [
+      "Prius 30",
+      "Prius α (40)"
+    ],
+    "price": 320000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "6 сар",
+    "stock": 0,
+    "zone": "front",
+    "description": "Цахилгаан хажуугийн толь. Prius 30, Prius α (40) загварт тохирно. Оригинал (OEM) бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "BO-003",
+    "section": "Сэлбэг",
+    "category": "Их бие",
+    "name": "Капот",
+    "models": [
+      "Prius 30"
+    ],
+    "price": 650000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 25,
+    "zone": "front",
+    "description": "Капот. Prius 30 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "BO-004",
+    "section": "Сэлбэг",
+    "category": "Их бие",
+    "name": "Урд сараалж",
+    "models": [
+      "Prius 30"
+    ],
+    "price": 150000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 7,
+    "zone": "front",
+    "description": "Урд сараалж. Prius 30 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "BO-005",
+    "section": "Сэлбэг",
+    "category": "Их бие",
+    "name": "Салхины шил",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 850000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "Баталгаагүй",
+    "stock": 2,
+    "zone": "roof",
+    "description": "Салхины шил. Prius 30, Prius 50 загварт тохирно. Оригинал (OEM) бараа."
+  },
+  {
+    "code": "BO-006",
+    "section": "Сэлбэг",
+    "category": "Их бие",
+    "name": "Арын бампер",
+    "models": [
+      "Prius 50"
+    ],
+    "price": 520000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 15,
+    "zone": "rear",
+    "description": "Арын бампер. Prius 50 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "AC-001",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Салон",
+    "name": "Арьсан суудлын бүрээс",
+    "models": [
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 450000,
+    "old_price": 520000,
+    "brand": "Аналог",
+    "warranty": "6 сар",
+    "stock": 9,
+    "zone": "interior",
+    "description": "Арьсан суудлын бүрээс. Prius 30, Prius α (40), Prius 50 загварт тохирно. Аналог бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "AC-002",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Салон",
+    "name": "3D шалны хивс",
+    "models": [
+      "Prius 30",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 180000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 12,
+    "zone": "interior",
+    "description": "3D шалны хивс. Prius 30, Prius 50, Prius 60 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "AC-003",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Салон",
+    "name": "Ачааны тасгийн хивс",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 85000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 4,
+    "zone": "rear",
+    "description": "Ачааны тасгийн хивс. Prius 30, Prius 50 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "AC-004",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Салон",
+    "name": "Жолооны бүрээс",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 45000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 0,
+    "zone": "interior",
+    "description": "Жолооны бүрээс. Prius 20, Prius 30, Prius α (40), Prius 50, Prius 60 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "AC-005",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Салон",
+    "name": "Салоны LED гэрэлтүүлэг",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 95000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "6 сар",
+    "stock": 25,
+    "zone": "interior",
+    "description": "Салоны LED гэрэлтүүлэг. Prius 30, Prius 50 загварт тохирно. Аналог бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "AC-006",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Электроник",
+    "name": "Android дэлгэц 10 инч",
+    "models": [
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 890000,
+    "old_price": 990000,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 7,
+    "zone": "interior",
+    "description": "Android дэлгэц 10 инч. Prius 30, Prius α (40), Prius 50 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "AC-007",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Электроник",
+    "name": "Арын камер",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 120000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 2,
+    "zone": "rear",
+    "description": "Арын камер. Prius 20, Prius 30, Prius α (40), Prius 50, Prius 60 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "AC-008",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Электроник",
+    "name": "Видео бичигч (урд + хойд)",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 260000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 15,
+    "zone": "roof",
+    "description": "Видео бичигч (урд + хойд). Prius 20, Prius 30, Prius α (40), Prius 50, Prius 60 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "AC-009",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Электроник",
+    "name": "Утасгүй цэнэглэгчтэй утасны тавиур",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 85000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "6 сар",
+    "stock": 9,
+    "zone": "interior",
+    "description": "Утасгүй цэнэглэгчтэй утасны тавиур. Prius 20, Prius 30, Prius α (40), Prius 50, Prius 60 загварт тохирно. Аналог бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "AC-010",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Электроник",
+    "name": "HUD хурдны дэлгэц",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 160000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "6 сар",
+    "stock": 12,
+    "zone": "interior",
+    "description": "HUD хурдны дэлгэц. Prius 30, Prius 50 загварт тохирно. Аналог бараа, 6 сар баталгаатай."
+  },
+  {
+    "code": "AC-011",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Гадна чимэглэл",
+    "name": "Арын спойлер",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 220000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 4,
+    "zone": "rear",
+    "description": "Арын спойлер. Prius 30, Prius 50 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "AC-012",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Гадна чимэглэл",
+    "name": "Хромон чимэглэлийн иж бүрдэл",
+    "models": [
+      "Prius 30",
+      "Prius α (40)"
+    ],
+    "price": 150000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 0,
+    "zone": "front",
+    "description": "Хромон чимэглэлийн иж бүрдэл. Prius 30, Prius α (40) загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "AC-014",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Гадна чимэглэл",
+    "name": "Шавар хамгаалагч (4ш)",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 55000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 7,
+    "zone": "wheels",
+    "description": "Шавар хамгаалагч (4ш). Prius 30, Prius 50 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "AC-015",
+    "section": "Тоноглол, чимэглэл",
+    "category": "Гадна чимэглэл",
+    "name": "Дээврийн ачааны тавиур",
+    "models": [
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 380000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 2,
+    "zone": "roof",
+    "description": "Дээврийн ачааны тавиур. Prius α (40), Prius 50 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "WH-001",
+    "section": "Обуд, дугуй",
+    "category": "Обуд",
+    "name": "15 инч хайлшин обуд (4ш)",
+    "models": [
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50"
+    ],
+    "price": 1650000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "1 жил",
+    "stock": 15,
+    "zone": "wheels",
+    "description": "15 инч хайлшин обуд (4ш). Prius 30, Prius α (40), Prius 50 загварт тохирно. Оригинал (OEM) бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "WH-002",
+    "section": "Обуд, дугуй",
+    "category": "Обуд",
+    "name": "17 инч хар спорт обуд (4ш)",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 2450000,
+    "old_price": 2690000,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 9,
+    "zone": "wheels",
+    "description": "17 инч хар спорт обуд (4ш). Prius 30, Prius 50 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "WH-003",
+    "section": "Обуд, дугуй",
+    "category": "Обуд",
+    "name": "16 инч обуд (4ш)",
+    "models": [
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 1950000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 12,
+    "zone": "wheels",
+    "description": "16 инч обуд (4ш). Prius α (40), Prius 50, Prius 60 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "WH-004",
+    "section": "Обуд, дугуй",
+    "category": "Обуд",
+    "name": "15 инч обудын таг (4ш)",
+    "models": [
+      "Prius 20",
+      "Prius 30"
+    ],
+    "price": 120000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 4,
+    "zone": "wheels",
+    "description": "15 инч обудын таг (4ш). Prius 20, Prius 30 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "WH-005",
+    "section": "Обуд, дугуй",
+    "category": "Дугуй",
+    "name": "Өвлийн дугуй 195/65R15 (4ш)",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 1480000,
+    "old_price": 1600000,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 0,
+    "zone": "wheels",
+    "description": "Өвлийн дугуй 195/65R15 (4ш). Prius 20, Prius 30, Prius 50 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "WH-006",
+    "section": "Обуд, дугуй",
+    "category": "Дугуй",
+    "name": "Шипэн өвлийн дугуй 195/65R15 (4ш)",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 1690000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 25,
+    "zone": "wheels",
+    "description": "Шипэн өвлийн дугуй 195/65R15 (4ш). Prius 30, Prius 50 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "WH-007",
+    "section": "Обуд, дугуй",
+    "category": "Дугуй",
+    "name": "Зуны дугуй 195/65R15 (4ш)",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 1120000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 7,
+    "zone": "wheels",
+    "description": "Зуны дугуй 195/65R15 (4ш). Prius 30, Prius 50 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "WH-008",
+    "section": "Обуд, дугуй",
+    "category": "Дугуй",
+    "name": "Бүх улирлын дугуй 215/45R17 (4ш)",
+    "models": [
+      "Prius 30",
+      "Prius 50"
+    ],
+    "price": 1780000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "1 жил",
+    "stock": 2,
+    "zone": "wheels",
+    "description": "Бүх улирлын дугуй 215/45R17 (4ш). Prius 30, Prius 50 загварт тохирно. Аналог бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "WH-009",
+    "section": "Обуд, дугуй",
+    "category": "Дугуйн дагалдах хэрэгсэл",
+    "name": "Цоожтой гайк (иж бүрдэл)",
+    "models": [
+      "Prius 20",
+      "Prius 30",
+      "Prius α (40)",
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 65000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 15,
+    "zone": "wheels",
+    "description": "Цоожтой гайк (иж бүрдэл). Prius 20, Prius 30, Prius α (40), Prius 50, Prius 60 загварт тохирно. Аналог бараа."
+  },
+  {
+    "code": "WH-010",
+    "section": "Обуд, дугуй",
+    "category": "Дугуйн дагалдах хэрэгсэл",
+    "name": "TPMS даралтын мэдрэгч (4ш)",
+    "models": [
+      "Prius 50",
+      "Prius 60"
+    ],
+    "price": 320000,
+    "old_price": null,
+    "brand": "Оригинал (OEM)",
+    "warranty": "1 жил",
+    "stock": 9,
+    "zone": "wheels",
+    "description": "TPMS даралтын мэдрэгч (4ш). Prius 50, Prius 60 загварт тохирно. Оригинал (OEM) бараа, 1 жил баталгаатай."
+  },
+  {
+    "code": "WH-011",
+    "section": "Обуд, дугуй",
+    "category": "Дугуйн дагалдах хэрэгсэл",
+    "name": "Нөөц дугуйн иж бүрдэл",
+    "models": [
+      "Prius 30",
+      "Prius α (40)"
+    ],
+    "price": 180000,
+    "old_price": null,
+    "brand": "Аналог",
+    "warranty": "Баталгаагүй",
+    "stock": 12,
+    "zone": "rear",
+    "description": "Нөөц дугуйн иж бүрдэл. Prius 30, Prius α (40) загварт тохирно. Аналог бараа."
+  }
+]
