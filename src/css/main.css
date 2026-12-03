@@ -22831,3 +22831,48 @@ body {
   left: 10px;
   font-weight: 700;
 }
+
+.app-product-thumb {
+  background: #f1f5f9;
+}
+.app-product-thumb img {
+  cursor: zoom-in;
+}
+.app-product-thumb .app-image-btn {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  opacity: 0.9;
+  border-radius: 999px;
+}
+
+.app-image-modal .modal-card {
+  width: min(920px, 94vw);
+}
+.app-image-modal .app-image-stage {
+  position: relative;
+  background: #0b1f3a;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+.app-image-modal .app-image-stage img {
+  display: block;
+  margin: 0 auto;
+  max-height: 62vh;
+  width: 100%;
+  object-fit: contain;
+}
+.app-image-modal .app-image-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 999px;
+  opacity: 0.85;
+}
+.app-image-modal .app-image-nav.is-prev {
+  left: 12px;
+}
+.app-image-modal .app-image-nav.is-next {
+  right: 12px;
+}

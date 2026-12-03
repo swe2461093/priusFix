@@ -2,7 +2,7 @@ import { t } from "../i18n/i18n.js";
 import { escapeHtml } from "../fn/format.js";
 import { CATEGORY_ICONS } from "../config.js";
 
-// groups = { "Сэлбэг": { "Тоормос": 6, "Хөдөлгүүр": 9 }, "Обуд, дугуй": {...} }
+// groups = { "Сэлбэг": { label: "Parts", cats: { "Тоормос": { label: "Brakes", count: 6 } } }, ... }
 export function renderCategoryList(groups) {
   return `
     <p class="menu-label"><i class="fas fa-layer-group"></i> ${t("search.byCategory")}</p>
@@ -14,21 +14,21 @@ export function renderCategoryList(groups) {
       </li>
       ${Object.entries(groups)
         .map(
-          ([section, cats]) => `
+          ([, section]) => `
         <li>
           <a class="app-toggle-sublist">
-            <span>${escapeHtml(section)}</span>
+            <span>${escapeHtml(section.label)}</span>
             <span class="icon is-small app-arrow"><i class="fas fa-chevron-down"></i></span>
           </a>
           <ul class="app-sublist">
-            ${Object.entries(cats)
+            ${Object.entries(section.cats)
               .map(
-                ([cat, count]) => `
+                ([cat, info]) => `
               <li>
                 <a class="app-cat-link app-sublist-item" data-category="${escapeHtml(cat)}">
                   <span class="icon"><i class="fas ${CATEGORY_ICONS[cat] || "fa-box"}"></i></span>
-                  <span>${escapeHtml(cat)}</span>
-                  <span class="tag is-rounded is-light ml-auto">${count}</span>
+                  <span>${escapeHtml(info.label)}</span>
+                  <span class="tag is-rounded is-light ml-auto">${info.count}</span>
                 </a>
               </li>`,
               )

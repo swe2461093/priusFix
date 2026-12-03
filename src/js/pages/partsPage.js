@@ -8,13 +8,15 @@ import { renderSearchName } from "../components/searchNameSidebar.js";
 import { renderSearchSettings } from "../components/searchSettingsSidebar.js";
 import { renderCategoryList } from "../components/categoryListSidebar.js";
 import { t } from "../i18n/i18n.js";
+import { loadImages } from "../services/imageService.js";
+import { bindImageButtons } from "../components/imageModal.js";
 
 export async function renderPartsPage(query = {}) {
   const app = document.getElementById("app");
   app.innerHTML = renderPageLayout({ content: renderNotification(t("parts.loading")) });
 
   try {
-    const products = await getProducts();
+    const [products] = await Promise.all([getProducts(), loadImages()]); // өгөгдөл + зургийн жагсаалт
     initProductData(products);
     resetSearchState(query); // #/parts?cat=Тоормос&model=Prius 30 гэх мэт
 
@@ -32,6 +34,7 @@ export async function renderPartsPage(query = {}) {
     bindSearchEvents();
     syncControls();
     renderResults();
+    bindImageButtons(document.getElementById("resultArea"));
   } catch (error) {
     app.innerHTML = renderPageLayout({ content: renderNotification(t("parts.error"), "danger") });
     console.error(error);

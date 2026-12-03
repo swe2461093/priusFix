@@ -7,6 +7,7 @@
     "sass": "sass --watch src/scss/main.scss src/css/main.css",
     "build:css": "sass src/scss/main.scss src/css/main.css --no-source-map --quiet-deps --silence-deprecation=import,global-builtin,color-functions,if-function",
     "build:images": "node src/tools/generate-images-json.mjs",
+    "convert:mnen": "node tools/convertProductsMnEn.mjs",
     "docs": "node tools/copyDocs.mjs",
     "start": "node tools/serve.mjs src 5500",
     "serve": "node tools/serve.mjs src 5500"

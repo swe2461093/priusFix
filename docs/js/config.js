@@ -1,6 +1,6 @@
 // Төслийн тохиргоо: өгөгдлийн файлын зам, машины загварууд
 export const CONFIG = {
-  dataPath: "./data/products.json",
+  dataPath: "./data/productsMnEn.json", // tools/convertProductsMnEn.mjs-ээр үүссэн { mn, en } өгөгдөл
   currency: "₮",
 };
 

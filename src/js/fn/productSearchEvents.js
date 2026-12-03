@@ -1,4 +1,5 @@
 import { renderProductCards } from "../components/productCards.js";
+import { tr } from "../i18n/i18n.js";
 
 // Хайлтын төлөв: бүх өгөгдөл + хэрэглэгчийн сонголтууд
 const state = {
@@ -13,11 +14,12 @@ export function initProductData(products) {
   state.products = products;
 }
 
-// Section -> category -> тоо гэсэн бүлэглэл (sidebar-ийн жагсаалтад)
+// Section -> category -> тоо гэсэн бүлэглэл. Түлхүүр нь монгол нэр (URL-д ашиглана), label нь одоогийн хэлээр.
 export function buildCategoryGroups(products) {
   return products.reduce((groups, p) => {
-    groups[p.section] ??= {};
-    groups[p.section][p.category] = (groups[p.section][p.category] || 0) + 1;
+    const section = (groups[p.section.mn] ??= { label: tr(p.section), cats: {} });
+    const cat = (section.cats[p.category.mn] ??= { label: tr(p.category), count: 0 });
+    cat.count++;
     return groups;
   }, {});
 }
@@ -27,8 +29,10 @@ export function filterProducts() {
   const text = state.text.trim().toLowerCase();
 
   const result = state.products.filter((p) => {
-    const matchText = !text || p.name.toLowerCase().includes(text) || p.code.toLowerCase().includes(text);
-    const matchCategory = !state.category || p.category === state.category;
+    // Монгол, англи аль ч нэрээр хайж болно.
+    const matchText =
+      !text || p.name.mn.toLowerCase().includes(text) || p.name.en.toLowerCase().includes(text) || p.code.toLowerCase().includes(text);
+    const matchCategory = !state.category || p.category.mn === state.category;
     const matchModel = !state.model || p.models.includes(state.model);
     return matchText && matchCategory && matchModel;
   });
@@ -36,7 +40,7 @@ export function filterProducts() {
   const sorters = {
     priceAsc: (a, b) => a.price - b.price,
     priceDesc: (a, b) => b.price - a.price,
-    name: (a, b) => a.name.localeCompare(b.name),
+    name: (a, b) => tr(a.name).localeCompare(tr(b.name)),
   };
   if (sorters[state.sort]) result.sort(sorters[state.sort]);
 
